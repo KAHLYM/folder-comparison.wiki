@@ -1,10 +1,10 @@
-### Publish a new GitHub Release
+### Draft a new GitHub Release
 
 1. [Draft a new release](https://github.com/KAHLYM/folder-comparison/releases/new)
 2. Select 'Choose a tag', enter the desired tag and select 'Create new tag: \<tag> on publish'
 3. Enter 'Release title' following the format `Release <tag>`
 4. Select 'Generate release notes'
-5. Select 'Publish release'
+5. Select 'Save draft'
 
 Note that binaries do not need to be uploaded.
 
@@ -16,3 +16,9 @@ This requires the [CHANGELOG.md](CHANGELOG.md) to be updated manually. The relea
 
 1. Open a console
 2. Enter the command `vsce publish <tag-without-prefixed-v>`
+
+### Publish GitHub Release
+
+1. Open [Releases](https://github.com/KAHLYM/folder-comparison/releases)
+2. Select 'Draft a new release'
+3. Select 'Publish release'
