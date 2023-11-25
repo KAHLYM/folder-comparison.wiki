@@ -20,5 +20,5 @@ This requires the [CHANGELOG.md](CHANGELOG.md) to be updated manually. The relea
 ### Publish GitHub Release
 
 1. Open [Releases](https://github.com/KAHLYM/folder-comparison/releases)
-2. Select 'Draft a new release'
+2. Select draft release
 3. Select 'Publish release'
