@@ -10,7 +10,7 @@ Note that binaries do not need to be uploaded.
 
 ### Update Changelog
 
-This requires the [CHANGELOG.md](CHANGELOG.md) to be updated manually. The release notes can be used for reference.
+This requires the [CHANGELOG.md](https://github.com/KAHLYM/folder-comparison/blob/main/CHANGELOG.md) to be updated manually. The release notes can be used for reference.
 
 ### Publish the Visual Studio Code Extension
 
