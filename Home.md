@@ -1,1 +1,1 @@
-Welcome to the folder-comparison wiki!
+👋 Welcome to the wiki!
