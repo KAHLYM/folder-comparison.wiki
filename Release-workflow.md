@@ -8,6 +8,10 @@
 
 Note that binaries do not need to be uploaded.
 
+### Update package version
+
+This requires the [package.json](https://github.com/KAHLYM/folder-comparison/blob/main/package.json) to be updated manually. This should be automated through GitHub actions soon.
+
 ### Update Changelog
 
 This requires the [CHANGELOG.md](https://github.com/KAHLYM/folder-comparison/blob/main/CHANGELOG.md) to be updated manually. The release notes can be used for reference.
